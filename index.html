@@ -1,81 +1,118 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Донат Minecraft-сервер</title>
-  <style>
-    body {
-      font-family: 'Arial', sans-serif;
-      background: #1e1e1e;
-      color: #f0f0f0;
-      margin: 0;
-      padding: 0;
-      text-align: center;
-    }
-    header {
-      background: #2c2c2c;
-      padding: 30px 0;
-    }
-    header h1 {
-      margin: 0;
-      color: #ffd700;
-    }
-    .content {
-      padding: 50px 20px;
-    }
-    .donate-card {
-      background: #2c2c2c;
-      border-radius: 12px;
-      padding: 20px;
-      margin: 20px auto;
-      max-width: 300px;
-      box-shadow: 0 0 10px #000;
-    }
-    .donate-card h2 {
-      color: #ff8c00;
-    }
-    .donate-card p {
-      font-size: 14px;
-      margin: 10px 0;
-    }
-    .donate-card button {
-      background: #ffd700;
-      color: #000;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: bold;
-      margin-top: 10px;
-    }
-    .donate-card button:hover {
-      background: #ffb700;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrokenWorld - Донат</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Общие стили */
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #1b5e20, #43a047);
+            color: #fff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: rgba(0,0,0,0.3);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #c8e6c9;
+        }
+
+        main {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        main h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        main p {
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .donate-button {
+            background: #66bb6a;
+            border: none;
+            padding: 15px 40px;
+            font-size: 20px;
+            color: #fff;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .donate-button:hover {
+            background: #81c784;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: #c8e6c9;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Добро пожаловать на наш Minecraft сервер!</h1>
-  </header>
-  <div class="content">
-    <h2>Поддержи сервер</h2>
-    <div class="donate-card">
-      <h2>VIP-пакет</h2>
-      <p>Доступ к эксклюзивным зонам и предметам</p>
-      <button onclick="window.location.href='https://www.paypal.com/donate?hosted_button_id=ТВОЙ_ID';">Донат через PayPal</button>
-    </div>
-    <div class="donate-card">
-      <h2>Монеты</h2>
-      <p>Получите внутриигровую валюту для покупки вещей</p>
-      <button onclick="window.location.href='https://www.paypal.com/donate?hosted_button_id=ТВОЙ_ID';">Донат через PayPal</button>
-    </div>
-    <div class="donate-card">
-      <h2>Эксклюзивный предмет</h2>
-      <p>Уникальный предмет, которого нет у других игроков</p>
-      <button onclick="window.location.href='https://www.paypal.com/donate?hosted_button_id=ТВОЙ_ID';">Донат через PayPal</button>
-    </div>
-  </div>
+    <header>
+        <h1>BrokenWorld</h1>
+        <nav>
+            <a href="#donate">Донат</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Поддержи наш проект!</h2>
+        <p>Каждый донат помогает развивать сервер и делать его лучше для всех игроков.</p>
+        <button class="donate-button" onclick="window.location.href='https://your-donation-link.com'">Сделать донат</button>
+    </main>
+
+    <footer id="contacts">
+        <p>Следи за нами:</p>
+        <a href="https://vk.com/yourvk" target="_blank">VK</a>
+        <a href="https://t.me/yourtg" target="_blank">Telegram</a>
+    </footer>
 </body>
 </html>
-добавить сайт
